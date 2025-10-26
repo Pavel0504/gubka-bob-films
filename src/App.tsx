@@ -84,7 +84,7 @@ function App() {
       <section ref={heroRef} className="relative h-screen flex items-center justify-center overflow-hidden mt-16">
         <div className="absolute inset-0 z-0">
           <img
-            src="https://papik.pro/grafic/uploads/posts/2023-03/thumbs/1680192103_papik-pro-p-gubka-bob-poster-30.jpg"
+            src="https://zastavki.gas-kvas.com/uploads/posts/2024-09/zastavki-gas-kvas-com-0edl-p-zastavki-na-rabochii-stol-spanch-bob-2.jpg"
             alt="SpongeBob Movie Poster"
             className="w-full h-full object-cover"
           />
